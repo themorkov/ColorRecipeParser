@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+          
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ColorRecipeParser.MainPage">
+
+    <VerticalStackLayout 
+        Padding="10" 
+        Spacing="10">
+        <!-- Окно отображения статуса рецептур -->
+        <ListView x:Name="RecipeStatusLabel"
+                  ItemsSource="{Binding HistoryRecipes}"
+                  VerticalScrollBarVisibility="Always"
+                  BackgroundColor="Azure"
+                  HeightRequest="60"
+                  Header= "Статус рецептур" >
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <!-- ViewCell обязателен для ListView в MAUI -->
+                    <ViewCell>
+                        <HorizontalStackLayout Spacing="15" Padding="10">
+                            <Label Text="{Binding Name}" FontAttributes="Bold" />
+                            <Label Text="{Binding Status}" />
+                        </HorizontalStackLayout>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+
+        </ListView>
+        <HorizontalStackLayout Padding="5" Spacing="70">
+            <!-- Изображение для отображения выбранного ресурса -->
+            <Image Source="{Binding CurrentImageSource}"
+                   HeightRequest="100"
+                   Aspect="AspectFit"
+                   HorizontalOptions="Start"/>
+            <!-- Кнопка настройки приложения -->
+            <Button x:Name="SettingBtn"
+                    ImageSource="settingicon.png"
+                    BackgroundColor="Transparent"
+                    BorderWidth="0"
+                    HorizontalOptions="End"                    
+                    HeightRequest="80"
+                    WidthRequest="80"/>
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout Padding="5" Spacing="70">
+            <!-- Список ресурсов для выбора -->
+            <Picker x:Name="SourcePicker" Title="Источник рецепта"
+                    SelectedIndexChanged="PickerSelectedIndexChanged"
+                    HorizontalOptions="Start">
+
+                <Picker.Items>
+                    <x:String>Standox</x:String>
+                    <x:String>Mariposa</x:String>
+                    <x:String>Gravihel</x:String>
+                </Picker.Items>
+            </Picker>
+            <!-- Кнопка загрузки рецепта -->
+            <Button
+                x:Name="OpenRecipeBtn"
+                Text="Открыть рецепт" 
+                BorderWidth="0"
+                HeightRequest="50"
+                HorizontalOptions="End"
+                Clicked="ClickedOpenRecipeBtn">
+                
+            </Button>
+        </HorizontalStackLayout>
+        <!-- Элемент отображения рецепта -->
+        <ListView x:Name="RecipeList"
+          ItemsSource="{Binding ScannedComponents}"
+          BackgroundColor="Azure"
+          HeightRequest="150">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <!-- ViewCell обязателен для ListView в MAUI -->
+                    <ViewCell>
+                        <HorizontalStackLayout Spacing="15" Padding="10">
+                            <Label Text="{Binding Code}" FontAttributes="Bold" />
+                            <Label Text="{Binding Weight}" />
+                            <Label Text="ед.изм." />
+                        </HorizontalStackLayout>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+
+        <HorizontalStackLayout Padding="5" Spacing="10">
+            <!-- Окно выбора контейнера -->
+            <Picker x:Name="ContainerPicker"
+                    ItemsSource="{Binding AvailableContainers}"
+                    ItemDisplayBinding="{Binding AppName}"
+                    Title="Выбрать контейнер"
+                    HorizontalOptions="Start"
+                    WidthRequest="170">
+
+            </Picker>
+            <!-- Окно выбора биндера -->
+            <Picker x:Name="BinderPicker"
+                    ItemsSource="{Binding AvailableBinders}"
+                    ItemDisplayBinding="{Binding AppName}" 
+                    Title="Выбрать биндер"
+                    HorizontalOptions="End"
+                    WidthRequest="150">
+ 
+            </Picker>
+        </HorizontalStackLayout>
+        
+        <HorizontalStackLayout Padding="5" Spacing="10">
+            <!-- Кнопка добавления контейнера -->
+            <Button x:Name="AddContainerBtn" 
+                    Text="Добавить контейнер"
+                    HorizontalOptions="Start"
+                    Clicked="ClickedAddContainerBtn"/>
+            <!-- Кнопка добавления биндера -->
+            <Button x:Name="AddBinderBtn"
+                    Text="Добавить биндер"
+                    HorizontalOptions="End"
+                    Clicked="ClickedAddBinderBtn"/>
+        </HorizontalStackLayout>
+        <!-- Кнопка отправки рецепта -->
+        <Button x:Name="SendRecipeBtn"
+                Text="Отправить рецепт"
+                Clicked="ClickedSendRecipeBtn"/>
+
+
+    </VerticalStackLayout>
+</ContentPage>
