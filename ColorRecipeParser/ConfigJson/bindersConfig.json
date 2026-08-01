@@ -1,14 +1,26 @@
 ﻿[
-    {
-        "appName": "888",
-        "article1c": "000888"
-    },
-    {
-        "appName": "701-001",
-        "article1c": "701001"
-    },
-    {
-        "appName": "TJM73",
-        "article1c": "tjm73"
-    }
+  {
+    "appName": "EASY/ Биндер 888",
+    "article1c": "888"
+  },
+  {
+    "appName": "Gravihel/BASE-701-001",
+    "article1c": "48071603"
+  },
+  {
+    "appName": "Mariposa/TJM73 ",
+    "article1c": "TJM73"
+  },
+  {
+    "appName": "Mariposa/Лак 2:1",
+    "article1c": "TQM1810"
+  },
+  {
+    "appName": "Mariposa/Отвердитель 2:1",
+    "article1c": "THM1925"
+  },
+  {
+    "appName": "HOTZ/ Биндер (5л)",
+    "article1c": "4673755215041"
+  }
 ]

@@ -1,12 +1,15 @@
 {
   "profiles": {
     "Windows Machine": {
-      "commandName": "Project",
+      "commandName": "MsixPackage",
       "nativeDebugging": false
     },
     "WSL": {
       "commandName": "WSL2",
       "distributionName": ""
+    },
+    "ColorRecipeParser": {
+      "commandName": "Project"
     }
   }
 }

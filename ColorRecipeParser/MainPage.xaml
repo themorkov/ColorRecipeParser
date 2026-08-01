@@ -13,8 +13,7 @@
                   ItemsSource="{Binding HistoryRecipes}"
                   VerticalScrollBarVisibility="Always"
                   BackgroundColor="Azure"
-                  HeightRequest="60"
-                  Header= "Статус рецептур" >
+                  HeightRequest="60" >
             <ListView.ItemTemplate>
                 <DataTemplate>
                     <!-- ViewCell обязателен для ListView в MAUI -->
@@ -28,23 +27,25 @@
             </ListView.ItemTemplate>
 
         </ListView>
-        <HorizontalStackLayout Padding="5" Spacing="70">
+        <HorizontalStackLayout Padding="5" Spacing="10">
             <!-- Изображение для отображения выбранного ресурса -->
             <Image Source="{Binding CurrentImageSource}"
                    HeightRequest="100"
                    Aspect="AspectFit"
                    HorizontalOptions="Start"/>
-            <!-- Кнопка настройки приложения -->
-            <Button x:Name="SettingBtn"
+            <!-- Кнопка удаления истории рецептур из окна статуса-->
+            <Button x:Name="DeleteHistoryBtn"
+                    Text="Удалить историю"                 
+                    HeightRequest="0"
+                    Clicked="ClickedDeleteHistoryRecipes"/>
+           <!-- <Button x:Name="SettingsBtn"
                     ImageSource="settingicon.png"
                     BackgroundColor="Transparent"
-                    BorderWidth="0"
-                    HorizontalOptions="End"                    
-                    HeightRequest="80"
-                    WidthRequest="80"/>
+                    BorderWidth="0"                  
+                    HeightRequest="0"/> -->
         </HorizontalStackLayout>
 
-        <HorizontalStackLayout Padding="5" Spacing="70">
+        <HorizontalStackLayout Padding="5" Spacing="10">
             <!-- Список ресурсов для выбора -->
             <Picker x:Name="SourcePicker" Title="Источник рецепта"
                     SelectedIndexChanged="PickerSelectedIndexChanged"
@@ -54,18 +55,32 @@
                     <x:String>Standox</x:String>
                     <x:String>Mariposa</x:String>
                     <x:String>Gravihel</x:String>
+                    <x:String>Normix</x:String>
                 </Picker.Items>
             </Picker>
             <!-- Кнопка загрузки рецепта -->
             <Button
                 x:Name="OpenRecipeBtn"
-                Text="Открыть рецепт" 
-                BorderWidth="0"
-                HeightRequest="50"
-                HorizontalOptions="End"
+                Text="Открыть" 
+                HeightRequest="0"
                 Clicked="ClickedOpenRecipeBtn">
-                
             </Button>
+            <!-- Кнопка добавления рецепта -->
+            <Button
+                x:Name="AddRecipeBtn"
+                Text="+"
+                HeightRequest="0"
+                Clicked="ClickedAddRecipeBtn">
+            </Button>
+
+                <!-- Кнопка удаления рецепта -->
+            <Button
+                x:Name="DeleteRecipeBtn"
+                Text="Удалить" 
+                HeightRequest="0"
+                Clicked="ClickedDeleteRecipeBtn">
+            </Button>
+
         </HorizontalStackLayout>
         <!-- Элемент отображения рецепта -->
         <ListView x:Name="RecipeList"
@@ -74,18 +89,31 @@
           HeightRequest="150">
             <ListView.ItemTemplate>
                 <DataTemplate>
-                    <!-- ViewCell обязателен для ListView в MAUI -->
                     <ViewCell>
-                        <HorizontalStackLayout Spacing="15" Padding="10">
-                            <Label Text="{Binding Code}" FontAttributes="Bold" />
-                            <Label Text="{Binding Weight}" />
-                            <Label Text="ед.изм." />
-                        </HorizontalStackLayout>
+                        <Grid Padding="10" ColumnDefinitions="*, Auto, Auto">
+                            <Label Grid.Column="0" 
+                           Text="{Binding AppName}" 
+                           FontAttributes="Bold" 
+                           VerticalOptions="Center"
+                           LineBreakMode="TailTruncation" />
+                            <HorizontalStackLayout Grid.Column="1" 
+                                           Spacing="5" 
+                                           VerticalOptions="Center" 
+                                           Margin="10,0">
+                                <Label Text="{Binding Weight}" />
+                                <Label Text="ед.изм." />
+                            </HorizontalStackLayout>
+
+                            <!-- Кнопка удалениия микса -->
+                            <Button Grid.Column="2"
+                            Text="Удалить"
+                            VerticalOptions="Center"
+                            Clicked="DeleteMixBtn"/>
+                        </Grid>
                     </ViewCell>
                 </DataTemplate>
             </ListView.ItemTemplate>
         </ListView>
-
 
         <HorizontalStackLayout Padding="5" Spacing="10">
             <!-- Окно выбора контейнера -->
@@ -120,11 +148,18 @@
                     HorizontalOptions="End"
                     Clicked="ClickedAddBinderBtn"/>
         </HorizontalStackLayout>
-        <!-- Кнопка отправки рецепта -->
-        <Button x:Name="SendRecipeBtn"
-                Text="Отправить рецепт"
-                Clicked="ClickedSendRecipeBtn"/>
-
-
+        <HorizontalStackLayout Padding="5" Spacing="25">
+            <!-- Кнопка отправки рецепта -->
+            <Button x:Name="SendRecipeBtn"
+         Text="Отправить рецепт"
+         HorizontalOptions="Start"
+         Clicked="ClickedSendRecipeBtn"/>
+            <!-- Кнопка изменения названия рецепта -->
+            <Button x:Name="ChangeRecipeNameBtn"
+         Text="Изменить название"
+         HorizontalOptions="End"
+         Clicked="ClickedChangeRecipeNameBtn"/>
+        </HorizontalStackLayout>
+       
     </VerticalStackLayout>
 </ContentPage>

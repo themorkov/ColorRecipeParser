@@ -1,3 +1,314 @@
-﻿[
-
+[
+  {
+    "appname": "MB008",
+    "article1c": "3045485"
+  },
+  {
+    "appname": "MB561",
+    "article1c": "3045422"
+  },
+  {
+    "appname": "MB562",
+    "article1c": "3045453"
+  },
+  {
+    "appname": "MB563",
+    "article1c": "3045492"
+  },
+  {
+    "appname": "MB564",
+    "article1c": "3045498"
+  },
+  {
+    "appname": "MB566",
+    "article1c": "3045429"
+  },
+  {
+    "appname": "MB567",
+    "article1c": "3045427"
+  },
+  {
+    "appname": "MB569",
+    "article1c": "3045466"
+  },
+  {
+    "appname": "MB570",
+    "article1c": "3045411"
+  },
+  {
+    "appname": "MB571",
+    "article1c": "3045495"
+  },
+  {
+    "appname": "MB573",
+    "article1c": "3045442"
+  },
+  {
+    "appname": "MB574",
+    "article1c": "3045428"
+  },
+  {
+    "appname": "MB575",
+    "article1c": "3045434"
+  },
+  {
+    "appname": "MB576",
+    "article1c": "3045424"
+  },
+  {
+    "appname": "MB577",
+    "article1c": "3045439"
+  },
+  {
+    "appname": "MB579",
+    "article1c": "3045433"
+  },
+  {
+    "appname": "MB580",
+    "article1c": "3045431"
+  },
+  {
+    "appname": "MB581",
+    "article1c": "3045436"
+  },
+  {
+    "appname": "MB582",
+    "article1c": "3045437"
+  },
+  {
+    "appname": "MB583",
+    "article1c": "3045475"
+  },
+  {
+    "appname": "MB585",
+    "article1c": "3045452"
+  },
+  {
+    "appname": "MB586",
+    "article1c": "3045423"
+  },
+  {
+    "appname": "MB587",
+    "article1c": "3045443"
+  },
+  {
+    "appname": "MB588",
+    "article1c": "3045451"
+  },
+  {
+    "appname": "MB589",
+    "article1c": "3045445"
+  },
+  {
+    "appname": "MB590",
+    "article1c": "3045651"
+  },
+  {
+    "appname": "MB593",
+    "article1c": "3045692"
+  },
+  {
+    "appname": "MB594",
+    "article1c": "3045621"
+  },
+  {
+    "appname": "MB595",
+    "article1c": "3045611"
+  },
+  {
+    "appname": "MB598",
+    "article1c": "3045654"
+  },
+  {
+    "appname": "MB599",
+    "article1c": "888"
+  },
+  {
+    "appname": "MB806",
+    "article1c": "3045831"
+  },
+  {
+    "appname": "MB810",
+    "article1c": "3045813"
+  },
+  {
+    "appname": "MB811",
+    "article1c": "3045691"
+  },
+  {
+    "appname": "MB812",
+    "article1c": "3045634"
+  },
+  {
+    "appname": "MB813",
+    "article1c": "3045671"
+  },
+  {
+    "appname": "MB814",
+    "article1c": "3045003"
+  },
+  {
+    "appname": "MB815",
+    "article1c": "3045401"
+  },
+  {
+    "appname": "MB816",
+    "article1c": "02049128"
+  },
+  {
+    "appname": "MB818",
+    "article1c": "MB  515"
+  },
+  {
+    "appname": "MB819",
+    "article1c": "32005170"
+  },
+  {
+    "appname": "MB851",
+    "article1c": "3045493"
+  },
+  {
+    "appname": "MB854",
+    "article1c": "3045499"
+  },
+  {
+    "appname": "MB855",
+    "article1c": "3045465"
+  },
+  {
+    "appname": "MB856",
+    "article1c": "3045421"
+  },
+  {
+    "appname": "MB857",
+    "article1c": "3045402"
+  },
+  {
+    "appname": "MB859",
+    "article1c": "3045455"
+  },
+  {
+    "appname": "MB861",
+    "article1c": "3045425"
+  },
+  {
+    "appname": "MB870",
+    "article1c": "3045415"
+  },
+  {
+    "appname": "MB882",
+    "article1c": "3042432"
+  },
+  {
+    "appname": "MB883",
+    "article1c": "3045477"
+  },
+  {
+    "appname": "MB884",
+    "article1c": "3045435"
+  },
+  {
+    "appname": "MB885",
+    "article1c": "3045459"
+  },
+  {
+    "appname": "MB891",
+    "article1c": "3045695"
+  },
+  {
+    "appname": "MB892",
+    "article1c": "3045694"
+  },
+  {
+    "appname": "MB895",
+    "article1c": "3045693"
+  },
+  {
+    "appname": "MB897",
+    "article1c": "3045497"
+  },
+  {
+    "appname": "PE801",
+    "article1c": "3045814"
+  },
+  {
+    "appname": "PE802",
+    "article1c": "3045835"
+  },
+  {
+    "appname": "PE803",
+    "article1c": "3045855"
+  },
+  {
+    "appname": "PE804",
+    "article1c": "3045825"
+  },
+  {
+    "appname": "PE805",
+    "article1c": "3045822"
+  },
+  {
+    "appname": "PE821",
+    "article1c": "3045464"
+  },
+  {
+    "appname": "PE823",
+    "article1c": "3045845"
+  },
+  {
+    "appname": "PE824",
+    "article1c": "3045844"
+  },
+  {
+    "appname": "PE825",
+    "article1c": "3045853"
+  },
+  {
+    "appname": "PE826",
+    "article1c": "3045817"
+  },
+  {
+    "appname": "PE827",
+    "article1c": "3045821"
+  },
+  {
+    "appname": "PE828",
+    "article1c": "3045875"
+  },
+  {
+    "appname": "PE829",
+    "article1c": "3045815"
+  },
+  {
+    "appname": "PE831",
+    "article1c": "3045862"
+  },
+  {
+    "appname": "PE836",
+    "article1c": "3045811"
+  },
+  {
+    "appname": "PE839",
+    "article1c": "3045854"
+  },
+  {
+    "appname": "MB841",
+    "article1c": "3045826"
+  },
+  {
+    "appname": "PE843",
+    "article1c": "3045837"
+  },
+  {
+    "appname": "PE844",
+    "article1c": "3045836"
+  },
+  {
+    "appname": "PE845",
+    "article1c": "3045857"
+  },
+  {
+    "appname": "PE846",
+    "article1c": "3045847"
+  }
 ]
