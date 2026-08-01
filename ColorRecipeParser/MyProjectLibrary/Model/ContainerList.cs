@@ -12,6 +12,7 @@ namespace ColorRecipeParser.MyProjectLibrary.Model
     public class ContainerList
     {
         public string AppName { get; set; }
+        public string Article1c { get; set; }
         public int Count { get; set; } = 1;
     }
 }

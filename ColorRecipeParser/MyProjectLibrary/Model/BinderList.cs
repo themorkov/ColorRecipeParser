@@ -11,7 +11,8 @@ namespace ColorRecipeParser.MyProjectLibrary.Model
     public class BinderList
     {
         public string AppName { get; set; }
-        public double Count { get; set; } = 0;
+        public string Article1c { get; set; }
+        public double Count { get; set; } = 0.01;
 
     }
 }

@@ -1,426 +1,382 @@
 ﻿[
-    {
-        "appName": "BSM31",
-        "article1c": "bsm31"
-    },
-    {
-        "appName": "BSM34",
-        "article1c": "bsm34"
-    },
-    {
-        "appName": "EBM05",
-        "article1c": "ebm05"
-    },
-    {
-        "appName": "EBM16",
-        "article1c": "ebm16"
-    },
-    {
-        "appName": "TJM01",
-        "article1c": "tjm01"
-    },
-    {
-        "appName": "TJM03",
-        "article1c": "tjm03"
-    },
-    {
-        "appName": "TJM09",
-        "article1c": "tjm09"
-    },
-    {
-        "appName": "TJM11",
-        "article1c": "tjm11"
-    },
-    {
-        "appName": "TJM114",
-        "article1c": "tjm114"
-    },
-    {
-        "appName": "TJM12",
-        "article1c": "tjm12"
-    },
-    {
-        "appName": "TJM13",
-        "article1c": "tjm13"
-    },
-    {
-        "appName": "TJM14",
-        "article1c": "tjm14"
-    },
-    {
-        "appName": "TJM15",
-        "article1c": "tjm15"
-    },
-    {
-        "appName": "TJM17",
-        "article1c": "tjm17"
-    },
-    {
-        "appName": "TJM18",
-        "article1c": "tjm18"
-    },
-    {
-        "appName": "TJM19",
-        "article1c": "tjm19"
-    },
-    {
-        "appName": "TJM22",
-        "article1c": "tjm22"
-    },
-    {
-        "appName": "TJM31",
-        "article1c": "tjm31"
-    },
-    {
-        "appName": "TJM32",
-        "article1c": "tjm32"
-    },
-    {
-        "appName": "TJM322",
-        "article1c": "tjm322"
-    },
-    {
-        "appName": "TJM33",
-        "article1c": "tjm33"
-    },
-    {
-        "appName": "TJM35",
-        "article1c": "tjm35"
-    },
-    {
-        "appName": "TJM36",
-        "article1c": "tjm36"
-    },
-    {
-        "appName": "TJM37",
-        "article1c": "tjm37"
-    },
-    {
-        "appName": "TJM41",
-        "article1c": "tjm41"
-    },
-    {
-        "appName": "TJM42",
-        "article1c": "tjm42"
-    },
-    {
-        "appName": "TJM43",
-        "article1c": "tjm43"
-    },
-    {
-        "appName": "TJM51",
-        "article1c": "tjm51"
-    },
-    {
-        "appName": "TJM52",
-        "article1c": "tjm52"
-    },
-    {
-        "appName": "TJM54",
-        "article1c": "tjm54"
-    },
-    {
-        "appName": "TJM55",
-        "article1c": "tjm55"
-    },
-    {
-        "appName": "TJM60",
-        "article1c": "tjm60"
-    },
-    {
-        "appName": "TJM72",
-        "article1c": "tjm72"
-    },
-    {
-        "appName": "TJM73",
-        "article1c": "tjm73"
-    },
-    {
-        "appName": "TJM81",
-        "article1c": "tjm81"
-    },
-    {
-        "appName": "TJM85",
-        "article1c": "tjm85"
-    },
-    {
-        "appName": "TJM86",
-        "article1c": "tjm86"
-    },
-    {
-        "appName": "TPM01",
-        "article1c": "tpm01"
-    },
-    {
-        "appName": "TPM02",
-        "article1c": "tpm02"
-    },
-    {
-        "appName": "TPM03",
-        "article1c": "tpm03"
-    },
-    {
-        "appName": "TPM05",
-        "article1c": "tpm05"
-    },
-    {
-        "appName": "TPM06",
-        "article1c": "tpm06"
-    },
-    {
-        "appName": "TPM07",
-        "article1c": "tpm07"
-    },
-    {
-        "appName": "TPM08",
-        "article1c": "tpm08"
-    },
-    {
-        "appName": "TPM10",
-        "article1c": "tpm10"
-    },
-    {
-        "appName": "TPM11",
-        "article1c": "tpm11"
-    },
-    {
-        "appName": "TPM12",
-        "article1c": "tpm12"
-    },
-    {
-        "appName": "TPM13",
-        "article1c": "tpm13"
-    },
-    {
-        "appName": "TPM14",
-        "article1c": "tpm14"
-    },
-    {
-        "appName": "TPM18",
-        "article1c": "tpm18"
-    },
-    {
-        "appName": "TPM20",
-        "article1c": "tpm20"
-    },
-    {
-        "appName": "TPM21",
-        "article1c": "tpm21"
-    },
-    {
-        "appName": "TPM23",
-        "article1c": "tpm23"
-    },
-    {
-        "appName": "TPM25",
-        "article1c": "tpm25"
-    },
-    {
-        "appName": "TPM26",
-        "article1c": "tpm26"
-    },
-    {
-        "appName": "TPM28",
-        "article1c": "tpm28"
-    },
-    {
-        "appName": "TPM29",
-        "article1c": "tpm29"
-    },
-    {
-        "appName": "TPM30",
-        "article1c": "tpm30"
-    },
-    {
-        "appName": "TPM31",
-        "article1c": "tpm31"
-    },
-    {
-        "appName": "TPM38",
-        "article1c": "tpm38"
-    },
-    {
-        "appName": "TPM40",
-        "article1c": "tpm40"
-    },
-    {
-        "appName": "TPM41",
-        "article1c": "tpm41"
-    },
-    {
-        "appName": "TPM43",
-        "article1c": "tpm43"
-    },
-    {
-        "appName": "TPM48",
-        "article1c": "tpm48"
-    },
-    {
-        "appName": "TPM92",
-        "article1c": "tpm92"
-    },
-    {
-        "appName": "TSM01",
-        "article1c": "tsm01"
-    },
-    {
-        "appName": "TSM11",
-        "article1c": "tsm11"
-    },
-    {
-        "appName": "TSM12",
-        "article1c": "tsm12"
-    },
-    {
-        "appName": "TSM13",
-        "article1c": "tsm13"
-    },
-    {
-        "appName": "TSM14",
-        "article1c": "tsm14"
-    },
-    {
-        "appName": "TSM15",
-        "article1c": "tsm15"
-    },
-    {
-        "appName": "TSM22",
-        "article1c": "tsm22"
-    },
-    {
-        "appName": "TSM31",
-        "article1c": "tsm31"
-    },
-    {
-        "appName": "TSM32",
-        "article1c": "tsm32"
-    },
-    {
-        "appName": "TSM33",
-        "article1c": "tsm33"
-    },
-    {
-        "appName": "TSM36",
-        "article1c": "tsm36"
-    },
-    {
-        "appName": "TSM37",
-        "article1c": "tsm37"
-    },
-    {
-        "appName": "TSM42",
-        "article1c": "tsm42"
-    },
-    {
-        "appName": "TSM43",
-        "article1c": "tsm43"
-    },
-    {
-        "appName": "TSM51",
-        "article1c": "tsm51"
-    },
-    {
-        "appName": "TSM52",
-        "article1c": "tsm52"
-    },
-    {
-        "appName": "TSM55",
-        "article1c": "tsm55"
-    },
-    {
-        "appName": "TSM60",
-        "article1c": "tsm60"
-    },
-    {
-        "appName": "TSM73",
-        "article1c": "tsm73"
-    },
-    {
-        "appName": "TSM74",
-        "article1c": "tsm74"
-    },
-    {
-        "appName": "TSM81",
-        "article1c": "tsm81"
-    },
-    {
-        "appName": "TSM82",
-        "article1c": "tsm82"
-    },
-    {
-        "appName": "TSM85",
-        "article1c": "tsm85"
-    },
-    {
-        "appName": "TYM02",
-        "article1c": "tym02"
-    },
-    {
-        "appName": "TYM06",
-        "article1c": "tym06"
-    },
-    {
-        "appName": "TYM08",
-        "article1c": "tym08"
-    },
-    {
-        "appName": "TYM13",
-        "article1c": "tym13"
-    },
-    {
-        "appName": "TYM14",
-        "article1c": "tym14"
-    },
-    {
-        "appName": "TYM15",
-        "article1c": "tym15"
-    },
-    {
-        "appName": "TYM23",
-        "article1c": "tym23"
-    },
-    {
-        "appName": "TYM24",
-        "article1c": "tym24"
-    },
-    {
-        "appName": "TYM25",
-        "article1c": "tym25"
-    },
-    {
-        "appName": "TYM31",
-        "article1c": "tym31"
-    },
-    {
-        "appName": "TYM32",
-        "article1c": "tym32"
-    },
-    {
-        "appName": "TYM40",
-        "article1c": "tym40"
-    },
-    {
-        "appName": "TYM50",
-        "article1c": "tym50"
-    },
-    {
-        "appName": "TYM61",
-        "article1c": "tym61"
-    },
-    {
-        "appName": "TYM63",
-        "article1c": "tym63"
-    },
-    {
-        "appName": "TYM64",
-        "article1c": "tym64"
-    },
-    {
-        "appName": "TYM65",
-        "article1c": "tym65"
-    },
-    {
-        "appName": "TYM67",
-        "article1c": "tym67"
-    }
+  {
+    "appName": "TSM01",
+    "article1c": "TSM01"
+  },
+  {
+    "appName": "TSM11",
+    "article1c": "TSM11"
+  },
+  {
+    "appName": "TSM12",
+    "article1c": "TSM12"
+  },
+  {
+    "appName": "TSM13",
+    "article1c": "TSM13"
+  },
+  {
+    "appName": "TSM14",
+    "article1c": "TSM14"
+  },
+  {
+    "appName": "TSM15",
+    "article1c": "TSM15"
+  },
+  {
+    "appName": "TSM22",
+    "article1c": "TSM22"
+  },
+  {
+    "appName": "TSM31",
+    "article1c": "TSM31"
+  },
+  {
+    "appName": "TSM32",
+    "article1c": "TSM32"
+  },
+  {
+    "appName": "TSM33",
+    "article1c": "TSM33"
+  },
+  {
+    "appName": "TSM36",
+    "article1c": "TSM36"
+  },
+  {
+    "appName": "TSM37",
+    "article1c": "TSM37"
+  },
+  {
+    "appName": "TSM42",
+    "article1c": "TSM42"
+  },
+  {
+    "appName": "TSM43",
+    "article1c": "TSM43"
+  },
+  {
+    "appName": "TSM51",
+    "article1c": "TSM51"
+  },
+  {
+    "appName": "TSM52",
+    "article1c": "TSM52"
+  },
+  {
+    "appName": "TSM55",
+    "article1c": "TSM55"
+  },
+  {
+    "appName": "TSM60",
+    "article1c": "TSM60"
+  },
+  {
+    "appName": "TSM73",
+    "article1c": "TSM73"
+  },
+  {
+    "appName": "TSM74",
+    "article1c": "TSM74"
+  },
+  {
+    "appName": "TSM81",
+    "article1c": "TSM81"
+  },
+  {
+    "appName": "TSM82",
+    "article1c": "TSM82"
+  },
+  {
+    "appName": "TSM85",
+    "article1c": "TSM85"
+  },
+  {
+    "appName": "TJM01",
+    "article1c": "TJM01"
+  },
+  {
+    "appName": "TJM81",
+    "article1c": "TJM81"
+  },
+  {
+    "appName": "TYM15",
+    "article1c": "TYM15"
+  },
+  {
+    "appName": "TYM23",
+    "article1c": "TYM23"
+  },
+  {
+    "appName": "TYM24",
+    "article1c": "TYM24"
+  },
+  {
+    "appName": "TJM03",
+    "article1c": "TJM03"
+  },
+  {
+    "appName": "TJM09",
+    "article1c": "TJM09"
+  },
+  {
+    "appName": "TJM11",
+    "article1c": "TJM11"
+  },
+  {
+    "appName": "TJM12",
+    "article1c": "TJM12"
+  },
+  {
+    "appName": "TJM13",
+    "article1c": "TJM13"
+  },
+  {
+    "appName": "TJM14",
+    "article1c": "TJM14"
+  },
+  {
+    "appName": "TJM15",
+    "article1c": "TJM15"
+  },
+  {
+    "appName": "TJM17",
+    "article1c": "TJM17"
+  },
+  {
+    "appName": "TJM18",
+    "article1c": "TJM18"
+  },
+  {
+    "appName": "TJM19",
+    "article1c": "TJM19"
+  },
+  {
+    "appName": "TJM22",
+    "article1c": "TJM22"
+  },
+  {
+    "appName": "TJM31",
+    "article1c": "TJM31"
+  },
+  {
+    "appName": "TJM32",
+    "article1c": "TJM32"
+  },
+  {
+    "appName": "TJM33",
+    "article1c": "TJM33"
+  },
+  {
+    "appName": "TJM35",
+    "article1c": "TJM35"
+  },
+  {
+    "appName": "TJM36",
+    "article1c": "TJM36"
+  },
+  {
+    "appName": "TJM37",
+    "article1c": "TJM37"
+  },
+  {
+    "appName": "TJM41",
+    "article1c": "TJM41"
+  },
+  {
+    "appName": "TJM42",
+    "article1c": "TJM42"
+  },
+  {
+    "appName": "TJM43",
+    "article1c": "TJM43"
+  },
+  {
+    "appName": "TJM51",
+    "article1c": "TJM51"
+  },
+  {
+    "appName": "TJM52",
+    "article1c": "TJM52"
+  },
+  {
+    "appName": "TJM54",
+    "article1c": "TJM54"
+  },
+  {
+    "appName": "TJM55",
+    "article1c": "TJM55"
+  },
+  {
+    "appName": "TJM60",
+    "article1c": "TJM60"
+  },
+  {
+    "appName": "TJM85",
+    "article1c": "TJM85"
+  },
+  {
+    "appName": "TJM86",
+    "article1c": "TJM86"
+  },
+  {
+    "appName": "TYM08",
+    "article1c": "TYM08"
+  },
+  {
+    "appName": "TYM13",
+    "article1c": "TYM13"
+  },
+  {
+    "appName": "TYM31",
+    "article1c": "TYM31"
+  },
+  {
+    "appName": "TYM40",
+    "article1c": "TYM40"
+  },
+  {
+    "appName": "TYM50",
+    "article1c": "TYM50"
+  },
+  {
+    "appName": "TYM63",
+    "article1c": "TYM63"
+  },
+  {
+    "appName": "TJM72",
+    "article1c": "TJM72"
+  },
+  {
+    "appName": "TJM73",
+    "article1c": "TJM73"
+  },
+  {
+    "appName": "TPM01",
+    "article1c": "TPM01"
+  },
+  {
+    "appName": "TPM02",
+    "article1c": "TPM02"
+  },
+  {
+    "appName": "TPM03",
+    "article1c": "TPM03"
+  },
+  {
+    "appName": "TPM10",
+    "article1c": "TPM10"
+  },
+  {
+    "appName": "TPM11",
+    "article1c": "TPM11"
+  },
+  {
+    "appName": "TPM12",
+    "article1c": "TPM12"
+  },
+  {
+    "appName": "TPM13",
+    "article1c": "TPM13"
+  },
+  {
+    "appName": "TPM20",
+    "article1c": "TPM20"
+  },
+  {
+    "appName": "TPM21",
+    "article1c": "TPM21"
+  },
+  {
+    "appName": "TPM23",
+    "article1c": "TPM23"
+  },
+  {
+    "appName": "TPM26",
+    "article1c": "TPM26"
+  },
+  {
+    "appName": "TPM30",
+    "article1c": "TPM30"
+  },
+  {
+    "appName": "TPM40",
+    "article1c": "TPM40"
+  },
+  {
+    "appName": "TPM41",
+    "article1c": "TPM41"
+  },
+  {
+    "appName": "TPM08",
+    "article1c": "TPM08"
+  },
+  {
+    "appName": "TPM18",
+    "article1c": "TPM18"
+  },
+  {
+    "appName": "TPM28",
+    "article1c": "TPM28"
+  },
+  {
+    "appName": "TPM29",
+    "article1c": "TPM29"
+  },
+  {
+    "appName": "TPM38",
+    "article1c": "TPM38"
+  },
+  {
+    "appName": "TPM48",
+    "article1c": "TPM48"
+  },
+  {
+    "appName": "TYM14",
+    "article1c": "TYM14"
+  },
+  {
+    "appName": "TYM25",
+    "article1c": "TYM25"
+  },
+  {
+    "appName": "TYM32",
+    "article1c": "TYM32"
+  },
+  {
+    "appName": "TJM114",
+    "article1c": "TJM114"
+  },
+  {
+    "appName": "BSM13",
+    "article1c": "BSM13"
+  },
+  {
+    "appName": "BSM31",
+    "article1c": "BSM31"
+  },
+  {
+    "appName": "TPM05",
+    "article1c": "TPM05"
+  },
+  {
+    "appName": "TPM06",
+    "article1c": "TPM06"
+  },
+  {
+    "appName": "TPM25",
+    "article1c": "TPM25"
+  },
+  {
+    "appName": "TYM61",
+    "article1c": "TYM61"
+  },
+  {
+    "appName": "TYM64",
+    "article1c": "TYM64"
+  },
+  {
+    "appName": "TYM65",
+    "article1c": "TYM65"
+  }
 ]

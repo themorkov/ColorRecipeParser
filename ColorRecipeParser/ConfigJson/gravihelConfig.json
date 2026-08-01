@@ -1,3 +1,262 @@
 ﻿[
-
+  {
+    "appName": "A-201-004",
+    "article1c": "48070203"
+  },
+  {
+    "appName": "A-202-014",
+    "article1c": "40091903"
+  },
+  {
+    "appName": "BASE-701-001",
+    "article1c": "48071603"
+  },
+  {
+    "appName": "EP-500-003",
+    "article1c": "48071303"
+  },
+  {
+    "appName": "PR20-ALKYD RAL",
+    "article1c": "48071703"
+  },
+  {
+    "appName": "PR50-EPOXY RAL",
+    "article1c": "48071803"
+  },
+  {
+    "appName": "PUR-401-005",
+    "article1c": "48070503"
+  },
+  {
+    "appName": "PUR-402-001",
+    "article1c": "48075903"
+  },
+  {
+    "appName": "PUR-402-002",
+    "article1c": "48076003"
+  },
+  {
+    "appName": "PUR-402-003",
+    "article1c": "48077503"
+  },
+  {
+    "appName": "PUR-402-005",
+    "article1c": "48070603"
+  },
+  {
+    "appName": "PUR-420-015",
+    "article1c": "48070903"
+  },
+  {
+    "appName": "PUR-421-011",
+    "article1c": "48076103"
+  },
+  {
+    "appName": "PUR-421-012",
+    "article1c": "48076203"
+  },
+  {
+    "appName": "PUR-430-BLK",
+    "article1c": "48076513"
+  },
+  {
+    "appName": "PUR-430-MIX",
+    "article1c": "48076413"
+  },
+  {
+    "appName": "PUR-450-005",
+    "article1c": "48071103"
+  },
+  {
+    "appName": "PUR-600-003",
+    "article1c": "48077313"
+  },
+  {
+    "appName": "VA-301-002",
+    "article1c": "48070303"
+  },
+  {
+    "appName": "VA-301-003",
+    "article1c": "48077403"
+  },
+  {
+    "appName": "GH-01",
+    "article1c": "47972103"
+  },
+  {
+    "appName": "GH-02",
+    "article1c": "47972203"
+  },
+  {
+    "appName": "GH-03",
+    "article1c": "47972303"
+  },
+  {
+    "appName": "GH-04",
+    "article1c": "47972403"
+  },
+  {
+    "appName": "GH-05",
+    "article1c": "47972503"
+  },
+  {
+    "appName": "GH-06",
+    "article1c": "47972602"
+  },
+  {
+    "appName": "GH-07",
+    "article1c": "47972702"
+  },
+  {
+    "appName": "GH-08",
+    "article1c": "47972803"
+  },
+  {
+    "appName": "GH-09",
+    "article1c": "47972902"
+  },
+  {
+    "appName": "GH-10",
+    "article1c": "47973003"
+  },
+  {
+    "appName": "GH-11",
+    "article1c": "47973102"
+  },
+  {
+    "appName": "GH-12",
+    "article1c": "47973203"
+  },
+  {
+    "appName": "GH-13",
+    "article1c": "47973302"
+  },
+  {
+    "appName": "GH-14",
+    "article1c": "47973403"
+  },
+  {
+    "appName": "GH-15",
+    "article1c": "47973502"
+  },
+  {
+    "appName": "GH-16",
+    "article1c": "47973602"
+  },
+  {
+    "appName": "GH-17",
+    "article1c": "47973703"
+  },
+  {
+    "appName": "GH-18",
+    "article1c": "47973803"
+  },
+  {
+    "appName": "GH-19",
+    "article1c": "47973902"
+  },
+  {
+    "appName": "GH-20",
+    "article1c": "47974003"
+  },
+  {
+    "appName": "GH-21",
+    "article1c": "47974102"
+  },
+  {
+    "appName": "GH-22",
+    "article1c": "47974302"
+  },
+  {
+    "appName": "GH-23",
+    "article1c": "47974202"
+  },
+  {
+    "appName": "GH-24",
+    "article1c": "40099702"
+  },
+  {
+    "appName": "GH-PP 40",
+    "article1c": "302017"
+  },
+  {
+    "appName": "GH-PP 41",
+    "article1c": "302018"
+  },
+  {
+    "appName": "GH-PP 42",
+    "article1c": "302019"
+  },
+  {
+    "appName": "GH-PP 43",
+    "article1c": "302020"
+  },
+  {
+    "appName": "GH-PP 44",
+    "article1c": "302021"
+  },
+  {
+    "appName": "GH-PP 46",
+    "article1c": "302040"
+  },
+  {
+    "appName": "GH-PP 47",
+    "article1c": "302041"
+  },
+  {
+    "appName": "Hard epoxy",
+    "article1c": "48072502"
+  },
+  {
+    "appName": "Hard PUR EXTRA",
+    "article1c": "48073802"
+  },
+  {
+    "appName": "Hard PUR HS",
+    "article1c": "48072402"
+  },
+  {
+    "appName": "Hard PUR single",
+    "article1c": "48074002"
+  },
+  {
+    "appName": "Hard PUR",
+    "article1c": "48072104"
+  },
+  {
+    "appName": "Thinn 1K",
+    "article1c": "48072804"
+  },
+  {
+    "appName": "Thinn epoxy",
+    "article1c": "48073002"
+  },
+  {
+    "appName": "Thinn ESS",
+    "article1c": "48072902"
+  },
+  {
+    "appName": "Thinn PUR",
+    "article1c": "48072702"
+  },
+  {
+    "appName": "Thinn vinyl 301",
+    "article1c": "48073104"
+  },
+  {
+    "appName": "Thinn PUR wood",
+    "article1c": "48073302"
+  },
+  {
+    "appName": "1K matt add",
+    "article1c": "48073402"
+  },
+  {
+    "appName": "2K matt add",
+    "article1c": "48092702"
+  },
+  {
+    "appName": "Anti-silicone cleaner",
+    "article1c": "48073704"
+  }
 ]
